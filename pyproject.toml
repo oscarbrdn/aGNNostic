@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agnnostic"
+version = "0.1.0"
+description = "A GNN for Orientation-agnostic Statistical Tests of Isotropy in the CMB"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+authors = [{ name = "Óscar Marzal Bardón", email = "oscar.marzal@estudiante.uam.es" }]
+keywords = ["cosmic-microwave-background", "statistical-isotropy", "multipole-vectors", "graph-neural-networks", "cosmology"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = [
+    "numpy>=2.2",
+    "scipy",
+    "healpy>=1.18.1",
+    "pyyaml",
+    "torch>=2.7",
+    "torch_geometric>=2.7",
+    # `polymv` is NOT on PyPI (it needs the MPSolve C library).
+    # Install it first, following https://github.com/oliveirara/polymv
+]
+
+[project.optional-dependencies]
+lcdm = ["camb"]                 # needed only to compute the LCDM reference C_ell
+plots = ["matplotlib"]          # confusion matrices and probability histograms
+dev = ["pytest", "camb", "matplotlib"]
+
+[project.urls]
+Homepage = "https://github.com/oscarbrdn/aGNNostic"
+Repository = "https://github.com/oscarbrdn/aGNNostic"
+
+[project.scripts]
+agnnostic = "agnnostic.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

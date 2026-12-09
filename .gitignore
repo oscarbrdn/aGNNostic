@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+venv/
+
+# Data, models and run outputs (large; never commit)
+*.npy
+*.npz
+*.pt
+*.pth
+*.fits
+runs/
+data/*
+!data/README.md
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

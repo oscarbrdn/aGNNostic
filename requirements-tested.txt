@@ -1,0 +1,11 @@
+# Exact versions with which the test suite passes (Python 3.13.2, Linux).
+# These are the versions of the environment where the paper pipeline was run.
+# polymv 2.0.0 is not on PyPI: install it separately (see README, 'Installation').
+numpy==2.4.3
+scipy==1.17.1
+healpy==1.19.0
+torch==2.7.1
+torch_geometric==2.7.0
+camb==1.6.5
+pyyaml==6.0.3
+matplotlib==3.11.2

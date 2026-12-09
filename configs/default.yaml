@@ -1,0 +1,33 @@
+# Default training configuration (the values used in the paper).
+# Run with:  agnnostic train --config configs/default.yaml
+
+seed: 0                       # seeds the data shuffle/split, weight init and batching
+
+data:
+  # One graph dataset (.pt, made with `agnnostic graphs`) per class; the label is the
+  # position in this list (0 = first file, 1 = second file, ...).
+  datasets:
+    - data/model_graphs.pt
+    - data/lcdm_graphs.pt
+  class_names: [model, LCDM]
+  train_fraction: 0.8         # random (non-stratified) split of the pooled graphs
+  # lmin / lmax are read from the dataset files; set them here only for .pt files without metadata
+
+model:
+  hidden_dim: 16
+  heads: 4
+  pooling: global             # global | multipole (add+max per multipole); both work with or without C_l
+  use_cl: auto                # auto: use C_l if the graphs carry it; false forces the baseline
+  dropout: 0.5
+
+train:
+  epochs: 20                  # also settable with `agnnostic train --epochs N`
+  batch_size: 32
+  lr: 5.0e-4
+  weight_decay: 1.0e-5
+  drop_last: true             # BatchNorm cannot train on a batch of size 1
+  device: auto                # auto | cpu | cuda
+
+output:
+  dir: runs/exp1
+  save_every: 10              # confusion matrix + probabilities every N epochs (and the last)

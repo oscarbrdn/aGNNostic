@@ -7,6 +7,8 @@ name = "agnnostic"
 version = "0.1.0"
 description = "A GNN for Orientation-agnostic Statistical Tests of Isotropy in the CMB"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11,<3.14"
 authors = [{ name = "Óscar Marzal Bardón", email = "oscar.marzal@estudiante.uam.es" }]
 keywords = ["cosmic-microwave-background", "statistical-isotropy", "multipole-vectors", "graph-neural-networks", "cosmology"]

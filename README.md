@@ -13,7 +13,7 @@ power spectrum `C_l`, and you can generate an isotropic ΛCDM reference for any 
 parameters to compare your model against.
 
 > **Status.** Pre-publication code accompanying a paper that is not yet on arXiv (citation to be added).
-> License: [MIT](LICENSE). Note that some dependencies carry their own licenses (e.g. `healpy` is GPL-2.0; `polymv`).
+> License: [MIT](LICENSE). Note that some dependencies carry their own licenses (e.g. [`healpy`](https://github.com/healpy/healpy); [`polymv`](https://github.com/oliveirara/polymv)).
 
 ## What is inside the graph
 

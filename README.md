@@ -187,5 +187,21 @@ effects are detectable depend on the models you compare and are not made by this
 
 ## Cite
 
-Please cite the paper (to be added) and `polymv` (Oliveira, Pereira & Quartin 2020; see the
-[`polymv` README](https://github.com/oliveirara/polymv#-citation)).
+If you use `aGNNostic` in your work, please cite the paper:
+
+> Marzal Bardón, Ó. & Carrón Duque, J. (2026). *Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic*. [arXiv:2612.17108](https://arxiv.org/abs/2612.17108)
+
+```bibtex
+@misc{marzalbardon2026testingstatisticalisotropycosmic,
+      title={Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic},
+      author={Óscar Marzal Bardón and Javier Carrón Duque},
+      year={2026},
+      eprint={2612.17108},
+      archivePrefix={arXiv},
+      primaryClass={astro-ph.CO},
+      url={https://arxiv.org/abs/2612.17108},
+}
+```
+
+Please also cite `polymv` (Oliveira, Pereira & Quartin 2020; see the
+[`polymv` README](https://github.com/oliveirara/polymv#-citation)), which computes the multipole vectors.

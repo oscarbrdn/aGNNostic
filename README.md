@@ -12,8 +12,8 @@ You choose `lmax`, the number of intra- and inter-multipole neighbours, whether 
 power spectrum `C_l`, and you can generate an isotropic ΛCDM reference for any cosmological
 parameters to compare your model against.
 
-> **Status.** Pre-publication code accompanying a paper that is not yet on arXiv (citation to be added).
-> License: [MIT](LICENSE). Note that some dependencies carry their own licenses (e.g. [`healpy`](https://github.com/healpy/healpy); [`polymv`](https://github.com/oliveirara/polymv)).
+[![arXiv](https://img.shields.io/badge/arXiv-2612.17108-b31b1b.svg)](https://arxiv.org/abs/2612.17108)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## What is inside the graph
 
